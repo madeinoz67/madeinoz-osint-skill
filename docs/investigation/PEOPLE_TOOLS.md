@@ -35,6 +35,12 @@
 
 ## People Search Engines
 
+**[UserSearch](https://usersearch.com/)**
+
+- **Purpose:** Manual username, email and phone research with premium data sources integrated in one platform
+- **Access:** Some username searches require no account; full platform access requires an account and premium data is paid
+- **Note:** Open the website separately; this reference does not add an automated integration. Corroborate matches before linking accounts to a person.
+
 **Pipl** (pipl.com)
 
 - **Purpose:** Identity resolution platform
